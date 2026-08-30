@@ -1,0 +1,41 @@
+# Machine-readable manifest for the capstone evaluator.
+name: flyrank-capstone-image-relevance
+description: >
+  AI image understanding & content matching engine. Tags an image library with
+  a vision model, embeds captions + posts into one semantic space, ranks images
+  per post, and a mismatch guard refuses wrong pairings with an explanation.
+track: backend-ai-engineering
+language: python
+framework: fastapi
+
+run: docker compose up
+seed: python -m scripts.seed
+test: pytest
+eval: python -m scripts.run_eval
+
+base_url: http://localhost:8000
+
+endpoints:
+  - method: POST
+    path: /jobs/vision-ingest
+    probe: "Run the batch job; every image gains schema-valid tags, ≥1 flagged."
+  - method: GET
+    path: /posts/1/images
+    probe: "Fox post → fox_01.jpg ranks first (accepted); wolf/dog lower (rejected)."
+  - method: GET
+    path: /posts/1/images/3/inspect
+    probe: "Force the wolf for the fox post → rejected with category/subject mismatch."
+  - method: GET
+    path: /posts/14/images
+    probe: "Emperor-penguins post → 'no confident match' + reasons."
+  - method: GET
+    path: /costs
+    probe: "Every vision/embedding call attributed with a cost entry."
+  - method: POST
+    path: /posts/1/reviews
+    probe: "Human-in-the-loop approve/reject of a pairing."
+
+notes: >
+  Default providers are offline (fixture vision + local fastembed embeddings) so
+  the demo and eval reproduce with no API key. Set VISION_PROVIDER=gemini and
+  GEMINI_API_KEY for the live vision path.

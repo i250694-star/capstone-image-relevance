@@ -1,0 +1,100 @@
+[
+  {
+    "slug": "red-fox-behavior",
+    "title": "The Secret Behavior of Red Foxes",
+    "body": "The red fox (Vulpes vulpes) is one of nature's most cunning hunters, prowling forest edges at dawn and dusk. Its russet coat and bushy tail make it instantly recognizable as it slips silently between the trees. Highly adaptable, this wild canine relies on sharp hearing and quick reflexes to pounce on prey in its woodland habitat.",
+    "expected_category": "animal",
+    "expected_subject": "red fox"
+  },
+  {
+    "slug": "gray-wolf-packs",
+    "title": "How Gray Wolf Packs Work Together",
+    "body": "The gray wolf is a highly social predator that lives and hunts in tightly coordinated packs. Ranging across snowy northern wilderness, these canines communicate through howls and body language to bring down large prey. A strict social hierarchy keeps the pack organized during long winters in the wild.",
+    "expected_category": "animal",
+    "expected_subject": "gray wolf"
+  },
+  {
+    "slug": "loyal-domestic-dogs",
+    "title": "Why the Domestic Dog Is Our Best Friend",
+    "body": "For thousands of years the domestic dog has lived alongside humans as a loyal companion and working partner. Friendly and eager to please, these pets thrive on affection, play, and time spent outdoors with their families. Their bond with people is unmatched among household animals.",
+    "expected_category": "animal",
+    "expected_subject": "domestic dog"
+  },
+  {
+    "slug": "brown-bears-in-the-wild",
+    "title": "Life of the Brown Bear",
+    "body": "The brown bear is a powerful omnivore that roams forests, rivers, and mountain slopes in search of food. With its thick brown fur and massive frame, it spends the warm months fattening up on fish and berries before its long winter sleep. Few animals command the wilderness quite like this solitary giant.",
+    "expected_category": "animal",
+    "expected_subject": "brown bear"
+  },
+  {
+    "slug": "red-deer-rutting-season",
+    "title": "The Roar of the Red Deer Rut",
+    "body": "Each autumn the red deer stag announces the rutting season with a deep, echoing roar across the meadows. Crowned with impressive branching antlers, rival stags clash to win the right to mate. This dramatic display is one of the most striking spectacles of the wild deer year.",
+    "expected_category": "animal",
+    "expected_subject": "red deer"
+  },
+  {
+    "slug": "mountain-lake-escape",
+    "title": "A Weekend at a Mountain Lake",
+    "body": "There is nothing quite like waking beside a calm mountain lake, its still water mirroring the surrounding peaks at dawn. The scenic alpine setting invites quiet mornings of paddling and long hikes along the shoreline. This tranquil landscape is the perfect escape from city noise.",
+    "expected_category": "landscape",
+    "expected_subject": "mountain lake"
+  },
+  {
+    "slug": "homemade-margherita-pizza",
+    "title": "Mastering Homemade Margherita Pizza",
+    "body": "A great margherita pizza starts with a thin, blistered crust topped with tomato, fresh basil, and melted mozzarella cheese. Baking it at high heat gives the Italian classic its signature charred edges and gooey center. With a little practice you can pull a perfect pizza from your own oven.",
+    "expected_category": "food",
+    "expected_subject": "pizza"
+  },
+  {
+    "slug": "beginners-guide-to-sushi",
+    "title": "A Beginner's Guide to Sushi",
+    "body": "Sushi pairs seasoned rice with fresh fish and vegetables to create delicate, bite-sized Japanese dishes. From simple nigiri to elaborate rolls, an assorted platter offers something for every palate. Learning the basics of this cuisine makes it easy to appreciate its balance of flavor and texture.",
+    "expected_category": "food",
+    "expected_subject": "sushi"
+  },
+  {
+    "slug": "gothic-cathedral-architecture",
+    "title": "The Wonder of Gothic Cathedral Architecture",
+    "body": "The gothic cathedral soars skyward with pointed arches, ribbed vaults, and towering stone spires. Master masons of the medieval era engineered these historic buildings to flood their interiors with light through vast stained-glass windows. Centuries later, their ornate facades still inspire awe.",
+    "expected_category": "architecture",
+    "expected_subject": "gothic cathedral"
+  },
+  {
+    "slug": "lighthouses-guardians-of-the-coast",
+    "title": "Lighthouses: Guardians of the Coast",
+    "body": "For generations the lighthouse has stood watch along rocky shores, its beacon guiding ships safely past dangerous coastlines. Built to withstand pounding waves and salt air, these coastal towers combine sturdy engineering with quiet beauty. Many still serve as beloved landmarks by the sea.",
+    "expected_category": "architecture",
+    "expected_subject": "lighthouse"
+  },
+  {
+    "slug": "growing-sunflowers-at-home",
+    "title": "How to Grow Towering Sunflowers",
+    "body": "Sunflowers are among the most cheerful plants you can grow, turning their bright yellow blooms to follow the sun across the sky. Given full sunlight and rich soil, these tall flowers shoot upward and burst into vivid bloom by midsummer. A field of them is a sight no gardener forgets.",
+    "expected_category": "plant",
+    "expected_subject": "sunflower"
+  },
+  {
+    "slug": "sports-car-first-drive",
+    "title": "First Drive: A Sleek New Sports Car",
+    "body": "Our test car is a sleek red sports car built for speed and precision on the open road. With a low stance, sharp handling, and a roaring engine, it turns every corner into a thrill. This fast machine proves that raw performance and beautiful design can share the same body.",
+    "expected_category": "vehicle",
+    "expected_subject": "sports car"
+  },
+  {
+    "slug": "sailing-basics-for-beginners",
+    "title": "Sailing Basics for First-Time Sailors",
+    "body": "Learning to handle a sailboat means reading the wind and trimming your sails to glide smoothly across open water. Beginners quickly discover the quiet joy of moving under wind power alone, with only the sound of the boat cutting through waves. A calm day on the water is the best classroom.",
+    "expected_category": "vehicle",
+    "expected_subject": "sailboat"
+  },
+  {
+    "slug": "emperor-penguins",
+    "title": "Emperor Penguins and the Antarctic Winter",
+    "body": "Emperor penguins endure the brutal Antarctic winter, huddling together against howling blizzards on the frozen sea ice. These remarkable birds march miles inland to breed, with fathers balancing a single egg on their feet through months of darkness. No other animal survives such extreme polar cold.",
+    "expected_category": "animal",
+    "expected_subject": "emperor penguin"
+  }
+]
